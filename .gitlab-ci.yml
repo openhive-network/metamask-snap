@@ -48,6 +48,7 @@ cache:
 default:
   tags:
     - public-runner-docker
+    - $RUNNER_TRUST
 
 .npm_based_job:
   before_script:
